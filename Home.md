@@ -1,1 +1,2 @@
-
+Uppertrain is a web application created to allow access for the management to have better overall visualization and understanding of staff employee summary details (Eg, Work Hours, Reason for applying leave, Work Schedule)
+This Application helps to elevate a better understanding analysis of staff proposition and increase the efficiency of staffs being under utilized to assists them in various arrangement. 
